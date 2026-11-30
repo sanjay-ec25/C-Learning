@@ -1,20 +1,18 @@
-//count the number of bit set in a number.
+//Reverse Bits in a integer 
 
 
-#include<stdio.h>
-#include<stdlib.h>
-int main(int cnt,char *arr[])
-{
-	unsigned int b=atoi(arr[1]);
-	int count=0;
-	for(int a=0;a<32;a++)
-	{
-		if((b&(1<<a))!=0)
-		{
-			count++;
-		}
-	}
-	printf("%d",count);
+#include <stdio.h>
+
+int main(void) {
+    unsigned int n = 1212;
+    unsigned int result = 0;
+
+    for (int i = 0; i < 32; i++) {
+        result = result << 1;
+        result = result | (n & 1);
+        n = n >> 1;
+    }
+
+    printf("%u\n", result);
+    return 0;
 }
-
-
