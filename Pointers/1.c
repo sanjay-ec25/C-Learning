@@ -13,5 +13,5 @@ int main()
 
 
 
-	printf("%d",addpointer(10,20));
+	printf("%d",addpointer(199,20));
 }
