@@ -1,3 +1,4 @@
+#include<stdio.h>
 #include<stdint.h>
 #include<stdlib.h>
 #include<sys/wait.h>
@@ -6,14 +7,16 @@
 
 int main()
 {
+	int x=2;
 	int pid=fork();
-	if(pid !=0)
+
+	if(pid==0)
 	{
-		return -1;
+		x++;
 	}
 
-	printf("Hello from Processes");
-
+	printf("The Value of X:%d\n",x);
 }
 
-
+//so process are two diff processes they do not share the same variable
+//fork() creates a process and returns the child pid to the parent program and 0 to the child process created 
