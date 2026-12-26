@@ -8,6 +8,15 @@
 int main()
 {
         int pid=fork();
-	printf("%d ",pid);
+	
+	if(pid==0)
+	{
+		printf("Hello from child process\n");
+	}
+	else
+	{
+		printf("Hello from the main process\n");
+	}
+
 }
 
