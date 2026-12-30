@@ -1,11 +1,10 @@
-//how to communicate between process using pipes 
+//how to communicate between process using pipes
 //A file descriptor is a small integer that a process uses to refer to something
 
 #include<stdio.h>
 #include<stdlib.h>
 #include<unistd.h>
 #include<sys/wait.h>
-
 int main()
 {
 	int fd[2];    //fd[0] is read and fd[1] is write 
@@ -33,14 +32,3 @@ int main()
 		printf("THE NUMBER IS %d",b);
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
